@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        form {
+            background-color: white;
+            width: 450px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            margin: 8px 0;
+            padding: 8px;
+        }
+
+        .btn {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="#" method="post">
+
+    <!-- Text input with inline CSS -->
+    <label>Full Name:</label><br>
+    <input type="text" name="name"
+    placeholder="Enter your name"
+    style="width: 90%;" required>
+    <br><br>
+
+    <!-- Email -->
+    <label>Email:</label><br>
+    <input type="email" name="email"
+    placeholder="Enter your email" required>
+    <br><br>
+
+    <!-- Password -->
+    <label>Password:</label><br>
+    <input type="password" name="password"
+    placeholder="Enter password">
+    <br><br>
+
+    <!-- Number -->
+    <label>Age:</label><br>
+    <input type="number" name="age" min="16" max="30">
+    <br><br>
+
+    <!-- Date -->
+    <label>Date of Birth:</label><br>
+    <input type="date" name="dob">
+    <br><br>
+
+    <!-- Radio buttons -->
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br><br>
+
+    <!-- Checkbox -->
+    <label>Hobbies:</label><br>
+    <input type="checkbox" name="hobby" value="Reading"> Reading
+    <input type="checkbox" name="hobby" value="Sports"> Sports
+    <input type="checkbox" name="hobby" value="Music"> Music
+    <br><br>
+
+    <!-- Select and Option -->
+    <label>Course:</label><br>
+    <select name="course">
+        <option value="">Select Course</option>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="EEE">EEE</option>
+        <option value="IT">IT</option>
+    </select>
+    <br><br>
+
+    <!-- Textarea -->
+    <label>Address:</label><br>
+    <textarea name="address" rows="4" cols="35"
+    placeholder="Enter your address"></textarea>
+    <br><br>
+
+    <!-- File upload -->
+    <label>Upload Photograph:</label><br>
+    <input type="file" name="photo" accept="image/*">
+    <br><br>
+
+    <!-- Telephone -->
+    <label>Mobile Number:</label><br>
+    <input type="tel" name="mobile"
+    placeholder="Enter mobile number">
+    <br><br>
+
+    <!-- URL -->
+    <label>Personal Website:</label><br>
+    <input type="url" name="website"
+    placeholder="https://example.com">
+    <br><br>
+
+    <!-- Time -->
+    <label>Preferred Interview Time:</label><br>
+    <input type="time" name="time">
+    <br><br>
+
+    <!-- Color -->
+    <label>Favourite Color:</label><br>
+    <input type="color" name="color">
+    <br><br>
+
+    <!-- Range -->
+    <label>Rate Your Computer Skills:</label><br>
+    <input type="range" name="skills" min="0" max="10">
+    <br><br>
+
+    <!-- Month -->
+    <label>Admission Month:</label><br>
+    <input type="month" name="month">
+    <br><br>
+
+    <!-- Week -->
+    <label>Preferred Week:</label><br>
+    <input type="week" name="week">
+    <br><br>
+
+    <!-- Search -->
+    <label>Search Department:</label><br>
+    <input type="search" name="search"
+    placeholder="Search department">
+    <br><br>
+
+    <!-- Hidden -->
+    <input type="hidden" name="studentID" value="101">
+
+    <!-- Buttons -->
+    <input type="submit" value="Register" class="btn">
+    <input type="reset" value="Reset" class="btn">
+    <input type="button" value="Click Me"
+    onclick="alert('Welcome Student!')" class="btn">
+
+</form>
+
+</body>
+</html>
